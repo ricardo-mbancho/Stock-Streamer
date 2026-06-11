@@ -25,9 +25,9 @@ The application simulates stock price updates and broadcasts them to connected c
 
 ```text
 src/
-├── server.ts
+├── index.ts
 ├── sockets/
-├── services/
+├── modules/
 ├── types/
 └── utils/
 ```
@@ -38,7 +38,6 @@ Clone the repository:
 
 ```bash
 git clone <repository-url>
-cd stock-streaming-server
 ```
 
 Install dependencies:
